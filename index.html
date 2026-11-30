@@ -3,23 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pokemon Team Builder</title>
+    <title>Pokemon Battle</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <main>
+        <h1>Pokemon Battle</h1>
 
-    <h1>Pokemon Team Builder</h1>
+        <form id="battle-form">
+            <input type="text" id="first-pokemon" placeholder="First Pokemon" aria-label="First Pokemon">
+            <input type="text" id="second-pokemon" placeholder="Second Pokemon" aria-label="Second Pokemon">
+            <button type="submit">Battle</button>
+        </form>
 
-    <div>
-        <input type="text" id="pokemonInput" placeholder="Enter Pokemon name">
-        <button id="addButton">Add Pokemon</button>
-        <button id="clearButton">Clear Team</button>
-    </div>
+        <p id="message" role="status"></p>
 
-    <p id="errorMessage"></p>
+        <div class="controls">
+            <p id="battle-count">0 battles</p>
+            <button type="button" id="clear-all">Clear All</button>
+        </div>
 
-    <div id="teamContainer"></div>
-
-    <script src="script.js"></script>
+        <div id="battle-log"></div>
+    </main>
 </body>
 </html>
